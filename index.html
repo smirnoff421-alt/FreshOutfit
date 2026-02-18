@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshOutfit | Redefine tu Estilo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-black': '#1a1a1a',
+                        'brand-accent': '#C68E76', // Terracota suave
+                        'brand-bg': '#FAFAFA',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-brand-bg text-brand-black font-sans antialiased">
+
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-serif text-2xl font-bold tracking-tighter">FreshOutfit.</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-wide text-gray-600">
+                    <a href="#" class="hover:text-brand-black transition">Tendencias</a>
+                    <a href="#" class="hover:text-brand-black transition">Capsule Wardrobe</a>
+                    <a href="#" class="hover:text-brand-black transition">Sostenibilidad</a>
+                    <a href="#" class="hover:text-brand-black transition">Reviews</a>
+                </div>
+                <div>
+                    <a href="#newsletter" class="bg-brand-black text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-gray-800 transition">Suscríbete</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-[85vh] flex items-center justify-center hero-bg">
+        <div class="absolute inset-0 bg-black/30"></div> <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <p class="text-white uppercase tracking-[0.2em] text-sm mb-4 font-semibold">Bienvenido a la nueva era de la moda</p>
+            <h1 class="font-serif text-5xl md:text-7xl text-white font-bold leading-tight mb-6">
+                El estilo no es lo que compras, <br><span class="italic font-light">es cómo lo vives.</span>
+            </h1>
+            <p class="text-gray-200 text-lg mb-8 max-w-2xl mx-auto font-light">
+                Análisis de tendencias, guías de estilo atemporal y moda consciente para la mujer moderna.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#latest" class="bg-white text-brand-black px-8 py-3 rounded-none text-sm font-bold uppercase tracking-widest hover:bg-gray-100 transition">Leer Artículos</a>
+                <a href="#" class="border border-white text-white px-8 py-3 rounded-none text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-brand-black transition">Sobre Nosotros</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-20 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="font-serif text-3xl font-bold mb-3">Explora por Categoría</h2>
+            <div class="w-16 h-0.5 bg-brand-accent mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group relative overflow-hidden h-96 cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Street Style" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-8">
+                    <h3 class="text-white font-serif text-2xl italic">Street Style</h3>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden h-96 cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1550614000-4b9519e00765?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Minimalismo" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-8">
+                    <h3 class="text-white font-serif text-2xl italic">Minimalismo</h3>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden h-96 cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1485230946086-1d99d529a132?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Accesorios" class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-8">
+                    <h3 class="text-white font-serif text-2xl italic">Accesorios</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="latest" class="bg-white py-20 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <span class="text-brand-accent font-bold uppercase tracking-widest text-xs">Lo más reciente</span>
+                    <h2 class="font-serif text-4xl mt-2 text-brand-black">Editor's Pick</h2>
+                </div>
+                <a href="#" class="hidden md:block text-sm font-semibold border-b border-brand-black pb-1 hover:text-brand-accent hover:border-brand-accent transition">Ver todo el blog</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+                <article class="flex flex-col group">
+                    <div class="overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="w-full h-64 object-cover transition duration-500 group-hover:opacity-90" alt="Blog Post">
+                    </div>
+                    <span class="text-xs font-bold text-gray-500 uppercase tracking-wide mb-2">Tendencias • 5 min lectura</span>
+                    <h3 class="font-serif text-xl font-bold mb-2 group-hover:text-brand-accent transition">5 prendas básicas que necesitas este Otoño</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Descubre cómo construir un armario cápsula eficiente sin sacrificar tu estilo personal durante la temporada de frío.</p>
+                    <a href="#" class="text-sm font-bold underline decoration-1 underline-offset-4 hover:text-brand-accent">Leer artículo</a>
+                </article>
+
+                <article class="flex flex-col group">
+                    <div class="overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="w-full h-64 object-cover transition duration-500 group-hover:opacity-90" alt="Blog Post">
+                    </div>
+                    <span class="text-xs font-bold text-gray-500 uppercase tracking-wide mb-2">Sostenibilidad • 7 min lectura</span>
+                    <h3 class="font-serif text-xl font-bold mb-2 group-hover:text-brand-accent transition">Marcas éticas que están cambiando el juego</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Analizamos las marcas que apuestan por el slow fashion y materiales reciclados sin perder el toque chic.</p>
+                    <a href="#" class="text-sm font-bold underline decoration-1 underline-offset-4 hover:text-brand-accent">Leer artículo</a>
+                </article>
+
+                <article class="flex flex-col group">
+                    <div class="overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="w-full h-64 object-cover transition duration-500 group-hover:opacity-90" alt="Blog Post">
+                    </div>
+                    <span class="text-xs font-bold text-gray-500 uppercase tracking-wide mb-2">Guías • 4 min lectura</span>
+                    <h3 class="font-serif text-xl font-bold mb-2 group-hover:text-brand-accent transition">La guía definitiva del "Smart Casual"</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">¿Oficina o cena informal? Aprende a dominar el código de vestimenta más confuso pero versátil.</p>
+                    <a href="#" class="text-sm font-bold underline decoration-1 underline-offset-4 hover:text-brand-accent">Leer artículo</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="newsletter" class="bg-brand-black text-white py-24">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="font-serif text-3xl md:text-5xl mb-6">Únete al <span class="italic text-brand-accent">FreshOutfit Club</span></h2>
+            <p class="text-gray-400 mb-10 text-lg">Recibe cada viernes nuestra selección curada de tendencias, descuentos exclusivos y trucos de estilismo directamente en tu inbox.</p>
+            
+            <form class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+                <input type="email" placeholder="Tu correo electrónico" class="flex-1 px-6 py-4 rounded-none text-brand-black focus:outline-none focus:ring-2 focus:ring-brand-accent" required>
+                <button type="submit" class="bg-brand-accent text-white px-8 py-4 font-bold uppercase tracking-widest hover:bg-white hover:text-brand-black transition duration-300">
+                    Suscribirme
+                </button>
+            </form>
+            <p class="text-gray-600 text-xs mt-4">Respetamos tu privacidad. Cero spam.</p>
+        </div>
+    </section>
+
+    <footer class="bg-white pt-16 pb-8 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center md:items-start gap-8">
+            <div class="text-center md:text-left">
+                <span class="font-serif text-xl font-bold">FreshOutfit.</span>
+                <p class="text-gray-500 text-sm mt-2 max-w-xs">Inspiración diaria para elevar tu estilo personal y comprar con consciencia.</p>
+            </div>
+            
+            <div class="flex gap-8 text-sm font-medium text-gray-600">
+                <a href="#" class="hover:text-brand-black">Instagram</a>
+                <a href="#" class="hover:text-brand-black">Pinterest</a>
+                <a href="#" class="hover:text-brand-black">TikTok</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-gray-100 text-center text-xs text-gray-400">
+            &copy; 2024 FreshOutfit. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
